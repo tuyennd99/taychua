@@ -1,0 +1,17 @@
+{
+  "process_name": "flash.exe",
+  "window_title_keyword": "Adobe Flash Player",
+  "emergency_stop_key": "F12",
+  "dry_run": false,
+  "click_delay_min": 0.08,
+  "click_delay_max": 0.15,
+  "click_button": "left",
+  "key_delay_min": 0.05,
+  "key_delay_max": 0.12,
+  "screenshot_dir": "screenshots",
+  "log_level": "INFO",
+  "log_dir": "logs",
+  "memory_scan_chunk_size": 4096,
+  "mouse_move_duration": 0.1,
+  "random_offset_pixels": 3
+}

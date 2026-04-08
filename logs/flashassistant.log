@@ -1,0 +1,1083 @@
+[2026-04-08 20:53:09] INFO     | FlashAssistant | Logger initialized [level=INFO, file=C:\Users\lllll\OneDrive\Máy tính\vpt\logs\flashassistant.log]
+[2026-04-08 20:53:09] INFO     | FlashAssistant | ==================================================
+[2026-04-08 20:53:09] INFO     | FlashAssistant | Flash Player Game Assistant v1.0
+[2026-04-08 20:53:09] INFO     | FlashAssistant | ==================================================
+[2026-04-08 20:53:09] INFO     | FlashAssistant | Mode: DRY-RUN
+[2026-04-08 20:53:09] INFO     | FlashAssistant | Process: flash.exe
+[2026-04-08 20:53:09] INFO     | FlashAssistant | Emergency stop: F12
+[2026-04-08 20:53:09] INFO     | FlashAssistant.WindowManager | WindowManager init [process=flash.exe, keyword=Adobe Flash Player]
+[2026-04-08 20:53:09] INFO     | FlashAssistant.InputSimulator | InputSimulator init [dry_run=True, offset=3px]
+[2026-04-08 20:53:09] INFO     | FlashAssistant.ScreenCapture | ScreenCapture init [dir=screenshots]
+[2026-04-08 20:53:09] INFO     | FlashAssistant.GUI | Emergency stop hotkey registered: F12
+[2026-04-08 20:53:09] INFO     | FlashAssistant.GUI | Starting Flash Game Assistant GUI...
+[2026-04-08 20:53:10] WARNING  | FlashAssistant.WindowManager | Flash Player window not found.
+[2026-04-08 20:53:47] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'Adobe Flash Player 10' [PID=14004, 1440x753]
+[2026-04-08 20:53:55] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=26024, 1066x724]
+[2026-04-08 20:54:50] INFO     | FlashAssistant.MemoryReader | Process opened [PID=26024]
+[2026-04-08 20:56:16] INFO     | FlashAssistant.MemoryReader | Scan results cleared.
+[2026-04-08 20:56:59] WARNING  | FlashAssistant.GUI | ⛔ EMERGENCY STOP ACTIVATED
+[2026-04-08 20:56:59] INFO     | FlashAssistant.AutoActions | Macro playback stopped.
+[2026-04-08 20:57:02] WARNING  | FlashAssistant.GUI | ⛔ EMERGENCY STOP ACTIVATED
+[2026-04-08 20:57:02] INFO     | FlashAssistant.AutoActions | Macro playback stopped.
+[2026-04-08 20:57:02] INFO     | FlashAssistant.MemoryReader | Process handle closed.
+[2026-04-08 20:57:02] INFO     | FlashAssistant | Application exited.
+[2026-04-08 20:57:05] INFO     | FlashAssistant | Logger initialized [level=INFO, file=C:\Users\lllll\OneDrive\Máy tính\vpt\logs\flashassistant.log]
+[2026-04-08 20:57:05] INFO     | FlashAssistant | ==================================================
+[2026-04-08 20:57:05] INFO     | FlashAssistant | Flash Player Game Assistant v1.0
+[2026-04-08 20:57:05] INFO     | FlashAssistant | ==================================================
+[2026-04-08 20:57:05] INFO     | FlashAssistant | Mode: DRY-RUN
+[2026-04-08 20:57:05] INFO     | FlashAssistant | Process: flash.exe
+[2026-04-08 20:57:05] INFO     | FlashAssistant | Emergency stop: F12
+[2026-04-08 20:57:05] INFO     | FlashAssistant.WindowManager | WindowManager init [process=flash.exe, keyword=Adobe Flash Player]
+[2026-04-08 20:57:05] INFO     | FlashAssistant.InputSimulator | InputSimulator init [dry_run=True, offset=3px]
+[2026-04-08 20:57:05] INFO     | FlashAssistant.ScreenCapture | ScreenCapture init [dir=screenshots]
+[2026-04-08 20:57:05] INFO     | FlashAssistant.GUI | Emergency stop hotkey registered: F12
+[2026-04-08 20:57:05] INFO     | FlashAssistant.GUI | Starting Flash Game Assistant GUI...
+[2026-04-08 20:57:06] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=26024, 1066x724]
+[2026-04-08 20:57:08] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=26024, 1066x724]
+[2026-04-08 20:57:10] INFO     | FlashAssistant.MemoryReader | Process opened [PID=26024]
+[2026-04-08 20:57:11] INFO     | FlashAssistant.MemoryReader | First scan: searching for int32 = 100 in 1115 regions...
+[2026-04-08 20:58:08] INFO     | FlashAssistant.MemoryReader | First scan complete: 20928 addresses found.
+[2026-04-08 21:03:05] INFO     | FlashAssistant.AutoActions | AutoClicker started [pos=(100,100), button=left, delay=0.08-0.15s]
+[2026-04-08 21:03:05] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(940, 326)] x1
+[2026-04-08 21:03:05] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(941, 328)] x1
+[2026-04-08 21:03:06] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(935, 328)] x1
+[2026-04-08 21:03:06] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(937, 325)] x1
+[2026-04-08 21:03:06] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(939, 329)] x1
+[2026-04-08 21:03:06] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(935, 325)] x1
+[2026-04-08 21:03:06] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(939, 331)] x1
+[2026-04-08 21:03:06] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(940, 328)] x1
+[2026-04-08 21:03:06] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(937, 326)] x1
+[2026-04-08 21:03:06] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(937, 330)] x1
+[2026-04-08 21:03:07] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(941, 330)] x1
+[2026-04-08 21:03:07] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(940, 325)] x1
+[2026-04-08 21:03:07] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(939, 329)] x1
+[2026-04-08 21:03:07] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(938, 329)] x1
+[2026-04-08 21:03:07] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(935, 328)] x1
+[2026-04-08 21:03:07] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(936, 331)] x1
+[2026-04-08 21:03:07] INFO     | FlashAssistant.AutoActions | AutoClicker stopped [total_clicks=16]
+[2026-04-08 21:03:15] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:15] INFO     | FlashAssistant.AutoActions | AutoKeyPresser started [keys=['space'], mode=sequence, delay=0.05-0.12s]
+[2026-04-08 21:03:16] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:16] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:16] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:16] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:16] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:16] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:16] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:16] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:16] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:16] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:16] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:16] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:17] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:17] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:17] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:17] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:17] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:17] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:17] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:17] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:17] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:17] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:17] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:18] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:18] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:18] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:18] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:18] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:18] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:18] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:18] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:18] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:18] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:18] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:18] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:19] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:19] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:19] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:19] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:19] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:19] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:19] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:19] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:19] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:19] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:19] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:19] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:20] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:20] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:20] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:20] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:20] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:20] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:20] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:20] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:20] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:20] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:21] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:21] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:21] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:21] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:21] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:21] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:21] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:21] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:21] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:21] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:21] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:21] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:21] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:22] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:22] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:22] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:22] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:22] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:22] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:22] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:22] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:22] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: space
+[2026-04-08 21:03:22] INFO     | FlashAssistant.AutoActions | AutoKeyPresser stopped [total_presses=80]
+[2026-04-08 21:03:29] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:29] INFO     | FlashAssistant.AutoActions | AutoKeyPresser started [keys=['b'], mode=sequence, delay=0.05-0.12s]
+[2026-04-08 21:03:29] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:29] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:29] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:29] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:29] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:29] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:29] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:30] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:30] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:30] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:30] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:30] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:30] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:30] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:30] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:30] INFO     | FlashAssistant.AutoActions | AutoKeyPresser stopped [total_presses=16]
+[2026-04-08 21:03:32] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=26024, 1066x724]
+[2026-04-08 21:03:32] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=26024, 1066x724]
+[2026-04-08 21:03:33] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=26024, 1066x724]
+[2026-04-08 21:03:34] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=26024, 1066x724]
+[2026-04-08 21:03:36] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=26024, 1066x724]
+[2026-04-08 21:03:48] INFO     | FlashAssistant.AutoActions | AutoClicker started [pos=(100,100), button=left, delay=0.08-0.15s]
+[2026-04-08 21:03:48] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(937, 326)] x1
+[2026-04-08 21:03:48] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(940, 331)] x1
+[2026-04-08 21:03:48] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(937, 331)] x1
+[2026-04-08 21:03:48] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(940, 330)] x1
+[2026-04-08 21:03:48] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(935, 325)] x1
+[2026-04-08 21:03:48] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(935, 330)] x1
+[2026-04-08 21:03:48] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(940, 327)] x1
+[2026-04-08 21:03:48] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(938, 329)] x1
+[2026-04-08 21:03:48] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(940, 328)] x1
+[2026-04-08 21:03:49] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(939, 328)] x1
+[2026-04-08 21:03:49] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(936, 325)] x1
+[2026-04-08 21:03:49] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(935, 325)] x1
+[2026-04-08 21:03:49] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(936, 326)] x1
+[2026-04-08 21:03:49] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Click left at (100, 100) [abs=(935, 328)] x1
+[2026-04-08 21:03:49] INFO     | FlashAssistant.AutoActions | AutoClicker stopped [total_clicks=14]
+[2026-04-08 21:03:51] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:51] INFO     | FlashAssistant.AutoActions | AutoKeyPresser started [keys=['b'], mode=sequence, delay=0.05-0.12s]
+[2026-04-08 21:03:51] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:51] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:51] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:51] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:51] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:51] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:51] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:51] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:51] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:52] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:52] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:52] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:52] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:52] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:52] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:52] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:52] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:52] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:52] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:53] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:53] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:53] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:53] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:53] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:53] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:53] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:53] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:53] INFO     | FlashAssistant.AutoActions | AutoKeyPresser stopped [total_presses=28]
+[2026-04-08 21:03:54] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:54] INFO     | FlashAssistant.AutoActions | AutoKeyPresser started [keys=['b'], mode=random, delay=0.05-0.12s]
+[2026-04-08 21:03:54] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:54] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:54] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:54] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:55] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:55] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:55] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:55] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:55] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:55] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:55] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:55] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:55] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:55] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:55] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:55] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:56] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:56] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:56] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:56] INFO     | FlashAssistant.InputSimulator | [DRY-RUN] Press key: b
+[2026-04-08 21:03:56] INFO     | FlashAssistant.AutoActions | AutoKeyPresser stopped [total_presses=21]
+[2026-04-08 21:04:14] INFO     | FlashAssistant.GUI | Dry-run mode: OFF
+[2026-04-08 21:04:16] INFO     | FlashAssistant.AutoActions | AutoKeyPresser started [keys=['b'], mode=random, delay=0.05-0.12s]
+[2026-04-08 21:04:18] INFO     | FlashAssistant.AutoActions | AutoKeyPresser stopped [total_presses=10]
+[2026-04-08 21:04:23] INFO     | FlashAssistant.AutoActions | AutoKeyPresser started [keys=['b'], mode=random, delay=0.05-0.12s]
+[2026-04-08 21:04:24] INFO     | FlashAssistant.AutoActions | AutoKeyPresser stopped [total_presses=7]
+[2026-04-08 21:04:29] INFO     | FlashAssistant.AutoActions | AutoKeyPresser started [keys=['b'], mode=random, delay=0.05-0.12s]
+[2026-04-08 21:04:29] INFO     | FlashAssistant.AutoActions | AutoKeyPresser stopped [total_presses=4]
+[2026-04-08 21:04:34] INFO     | FlashAssistant.AutoActions | AutoClicker started [pos=(100,100), button=left, delay=0.08-0.15s]
+[2026-04-08 21:04:39] WARNING  | FlashAssistant.GUI | ⛔ EMERGENCY STOP ACTIVATED
+[2026-04-08 21:04:39] INFO     | FlashAssistant.AutoActions | AutoClicker stopped [total_clicks=20]
+[2026-04-08 21:04:39] INFO     | FlashAssistant.AutoActions | Macro playback stopped.
+[2026-04-08 21:04:47] INFO     | FlashAssistant.AutoActions | AutoKeyPresser started [keys=['b'], mode=random, delay=0.05-0.12s]
+[2026-04-08 21:04:47] INFO     | FlashAssistant.AutoActions | AutoKeyPresser stopped [total_presses=5]
+[2026-04-08 21:04:54] INFO     | FlashAssistant.AutoActions | AutoKeyPresser started [keys=['b'], mode=sequence, delay=0.05-0.12s]
+[2026-04-08 21:04:55] INFO     | FlashAssistant.AutoActions | AutoKeyPresser stopped [total_presses=5]
+[2026-04-08 21:04:57] INFO     | FlashAssistant.AutoActions | AutoKeyPresser started [keys=['b'], mode=sequence, delay=0.05-0.12s]
+[2026-04-08 21:04:59] INFO     | FlashAssistant.AutoActions | AutoKeyPresser stopped [total_presses=12]
+[2026-04-08 21:05:03] INFO     | FlashAssistant.AutoActions | AutoKeyPresser started [keys=['b'], mode=sequence, delay=0.05-0.12s]
+[2026-04-08 21:05:04] INFO     | FlashAssistant.AutoActions | AutoKeyPresser stopped [total_presses=6]
+[2026-04-08 21:05:54] INFO     | FlashAssistant.MemoryReader | First scan: searching for int32 = 100 in 1117 regions...
+[2026-04-08 21:06:16] INFO     | FlashAssistant.MemoryReader | Scan results cleared.
+[2026-04-08 21:06:26] INFO     | FlashAssistant.MemoryReader | First scan: searching for int32 = 150 in 1300 regions...
+[2026-04-08 21:06:41] INFO     | FlashAssistant.MemoryReader | Scan results cleared.
+[2026-04-08 21:06:56] INFO     | FlashAssistant.MemoryReader | First scan: searching for int32 = 150 in 1254 regions...
+[2026-04-08 21:07:11] INFO     | FlashAssistant.MemoryReader | First scan complete: 6921 addresses found.
+[2026-04-08 21:07:44] INFO     | FlashAssistant.MemoryReader | Next scan: filtering 8883 addresses for value 146...
+[2026-04-08 21:08:23] INFO     | FlashAssistant.MemoryReader | First scan complete: 11298 addresses found.
+[2026-04-08 21:08:28] WARNING  | FlashAssistant.GUI | ⛔ EMERGENCY STOP ACTIVATED
+[2026-04-08 21:08:28] INFO     | FlashAssistant.AutoActions | Macro playback stopped.
+[2026-04-08 21:08:28] INFO     | FlashAssistant.MemoryReader | Process handle closed.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:08:28] INFO     | FlashAssistant | Application exited.
+[2026-04-08 21:28:54] INFO     | FlashAssistant | Logger initialized [level=INFO, file=C:\Users\lllll\OneDrive\Máy tính\vpt\logs\flashassistant.log]
+[2026-04-08 21:28:54] INFO     | FlashAssistant | ==================================================
+[2026-04-08 21:28:54] INFO     | FlashAssistant | Flash Player Game Assistant v1.0
+[2026-04-08 21:28:54] INFO     | FlashAssistant | ==================================================
+[2026-04-08 21:28:54] INFO     | FlashAssistant | Mode: LIVE
+[2026-04-08 21:28:54] INFO     | FlashAssistant | Process: flash.exe
+[2026-04-08 21:28:54] INFO     | FlashAssistant | Emergency stop: F12
+[2026-04-08 21:28:54] INFO     | FlashAssistant.WindowManager | WindowManager init [process=flash.exe, keyword=Adobe Flash Player]
+[2026-04-08 21:28:54] INFO     | FlashAssistant.InputSimulator | InputSimulator init [dry_run=False, offset=3px]
+[2026-04-08 21:28:54] INFO     | FlashAssistant.ScreenCapture | ScreenCapture init [dir=screenshots]
+[2026-04-08 21:28:54] INFO     | FlashAssistant.SOLReader | SOLReader initialized.
+[2026-04-08 21:28:54] INFO     | FlashAssistant.ScreenOCR | ScreenOCR initialized [tesseract=available, lang=eng]
+[2026-04-08 21:28:54] INFO     | FlashAssistant.TraceLog | TraceLogMonitor initialized [log=C:\Users\lllll\AppData\Roaming\Macromedia\Flash Player\Logs\flashlog.txt]
+[2026-04-08 21:28:54] INFO     | FlashAssistant.GUI | Emergency stop hotkey registered: F12
+[2026-04-08 21:28:54] INFO     | FlashAssistant.GUI | Starting Flash Game Assistant GUI...
+[2026-04-08 21:28:55] WARNING  | FlashAssistant.WindowManager | Flash Player window not found.
+[2026-04-08 21:29:13] INFO     | FlashAssistant.TraceLog | Creating mm.cfg at C:\Users\lllll\mm.cfg
+[2026-04-08 21:29:13] INFO     | FlashAssistant.TraceLog | mm.cfg configured. Restart Flash Player for changes to take effect.
+[2026-04-08 21:29:21] INFO     | FlashAssistant.TraceLog | Trace log monitoring started [interval=0.5s]
+[2026-04-08 21:29:31] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=23296, 1066x724]
+[2026-04-08 21:29:56] INFO     | FlashAssistant.SOLReader | Found 4 .sol files.
+[2026-04-08 21:30:02] INFO     | FlashAssistant.SOLReader | Parsed SOL: 'settings' [15 variables, AMF0, 386 bytes]
+[2026-04-08 21:30:03] INFO     | FlashAssistant.SOLReader | Parsed SOL: 's3-vuaphapthuat.goplay.vn/settings' [3 variables, AMF0, 95 bytes]
+[2026-04-08 21:30:04] INFO     | FlashAssistant.SOLReader | Parsed SOL: 'musicSetting' [0 variables, AMF3, 49 bytes]
+[2026-04-08 21:30:04] INFO     | FlashAssistant.SOLReader | Parsed SOL: 'gameQualitySet' [0 variables, AMF3, 51 bytes]
+[2026-04-08 21:30:05] INFO     | FlashAssistant.SOLReader | Parsed SOL: 'settings' [15 variables, AMF0, 386 bytes]
+[2026-04-08 21:30:19] INFO     | FlashAssistant.ScreenOCR | Added OCR region 'HP' [(50,10) 80x25, type=int]
+[2026-04-08 21:30:23] ERROR    | FlashAssistant.ScreenOCR | OCR failed for region 'HP': tesseract is not installed or it's not in your PATH. See README file for more information.
+[2026-04-08 21:31:16] INFO     | FlashAssistant.ScreenOCR | Added OCR region 'HP' [(50,10) 80x25, type=int]
+[2026-04-08 21:31:20] ERROR    | FlashAssistant.ScreenOCR | OCR failed for region 'HP': tesseract is not installed or it's not in your PATH. See README file for more information.
+[2026-04-08 21:31:28] WARNING  | FlashAssistant.TraceLog | Monitor already running.
+[2026-04-08 21:31:52] INFO     | FlashAssistant.MemoryReader | Process opened [PID=23296]
+[2026-04-08 21:31:53] INFO     | FlashAssistant.MemoryReader | First scan: searching for int32 = 150 in 1210 regions...
+[2026-04-08 21:32:54] INFO     | FlashAssistant.MemoryReader | First scan complete: 5681 addresses found.
+[2026-04-08 21:33:38] INFO     | FlashAssistant.MemoryReader | Next scan: filtering 5681 addresses for value 149...
+[2026-04-08 21:33:38] INFO     | FlashAssistant.MemoryReader | Next scan complete: 5681 -> 0 addresses.
+[2026-04-08 21:33:45] INFO     | FlashAssistant.MemoryReader | First scan: searching for int32 = 150 in 1216 regions...
+[2026-04-08 21:33:58] INFO     | FlashAssistant.MemoryReader | Scan results cleared.
+[2026-04-08 21:34:03] INFO     | FlashAssistant.MemoryReader | First scan: searching for int32 = 150 in 1210 regions...
+[2026-04-08 21:34:21] WARNING  | FlashAssistant.GUI | ⛔ EMERGENCY STOP ACTIVATED
+[2026-04-08 21:34:21] INFO     | FlashAssistant.AutoActions | Macro playback stopped.
+[2026-04-08 21:34:21] INFO     | FlashAssistant.TraceLog | Trace log monitoring stopped.
+[2026-04-08 21:34:21] INFO     | FlashAssistant.MemoryReader | Process handle closed.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:34:21] INFO     | FlashAssistant | Application exited.
+[2026-04-08 21:34:21] ERROR    | FlashAssistant.MemoryReader | Process not opened.
+[2026-04-08 21:35:31] INFO     | FlashAssistant | Logger initialized [level=INFO, file=C:\Users\lllll\OneDrive\Máy tính\vpt\logs\flashassistant.log]
+[2026-04-08 21:35:31] INFO     | FlashAssistant | ==================================================
+[2026-04-08 21:35:31] INFO     | FlashAssistant | Flash Player Game Assistant v1.0
+[2026-04-08 21:35:31] INFO     | FlashAssistant | ==================================================
+[2026-04-08 21:35:31] INFO     | FlashAssistant | Mode: LIVE
+[2026-04-08 21:35:31] INFO     | FlashAssistant | Process: flash.exe
+[2026-04-08 21:35:31] INFO     | FlashAssistant | Emergency stop: F12
+[2026-04-08 21:35:31] INFO     | FlashAssistant.WindowManager | WindowManager init [process=flash.exe, keyword=Adobe Flash Player]
+[2026-04-08 21:35:31] INFO     | FlashAssistant.InputSimulator | InputSimulator init [dry_run=False, offset=3px]
+[2026-04-08 21:35:31] INFO     | FlashAssistant.ScreenCapture | ScreenCapture init [dir=screenshots]
+[2026-04-08 21:35:31] INFO     | FlashAssistant.SOLReader | SOLReader initialized.
+[2026-04-08 21:35:31] INFO     | FlashAssistant.ScreenOCR | ScreenOCR initialized [tesseract=available, lang=eng]
+[2026-04-08 21:35:31] INFO     | FlashAssistant.TraceLog | TraceLogMonitor initialized [log=C:\Users\lllll\AppData\Roaming\Macromedia\Flash Player\Logs\flashlog.txt]
+[2026-04-08 21:35:31] INFO     | FlashAssistant.GUI | Emergency stop hotkey registered: F12
+[2026-04-08 21:35:31] INFO     | FlashAssistant.GUI | Starting Flash Game Assistant GUI...
+[2026-04-08 21:35:32] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=23296, 1066x724]
+[2026-04-08 21:36:14] INFO     | FlashAssistant.SWFAnalyzer | Downloading SWF from: https://s3-vuaphapthuat.goplay.vn/s/s48/GameLoader.swf?user=dsa_zxc16@goid&pass=186b97f61dd4bdb1a272580dcbc152b7&version=0.9.9a33.490
+[2026-04-08 21:36:15] INFO     | FlashAssistant.SWFAnalyzer | SWF downloaded: C:\Users\lllll\OneDrive\Máy tính\vpt\downloads\GameLoader.swf (109.4 KB)
+[2026-04-08 21:36:15] INFO     | FlashAssistant.SWFAnalyzer | SWF: v9, zlib, 1050x665, 30.0 fps, 1 frames
+[2026-04-08 21:36:15] INFO     | FlashAssistant.SWFAnalyzer | Parsed 31 tags from SWF.
+[2026-04-08 21:36:15] INFO     | FlashAssistant.SWFAnalyzer | Analysis complete: AS3 [2 classes, 46 methods, 70 variables, 99 constants]
+[2026-04-08 21:36:26] INFO     | FlashAssistant.SWFAnalyzer | Found 0 cached SWF files.
+[2026-04-08 21:36:31] INFO     | FlashAssistant.SWFAnalyzer | Downloading SWF from: https://s3-vuaphapthuat.goplay.vn/s/s48/GameLoader.swf?user=dsa_zxc16@goid&pass=186b97f61dd4bdb1a272580dcbc152b7&version=0.9.9a33.490
+[2026-04-08 21:36:31] INFO     | FlashAssistant.SWFAnalyzer | SWF downloaded: C:\Users\lllll\OneDrive\Máy tính\vpt\downloads\GameLoader.swf (109.4 KB)
+[2026-04-08 21:36:31] INFO     | FlashAssistant.SWFAnalyzer | SWF: v9, zlib, 1050x665, 30.0 fps, 1 frames
+[2026-04-08 21:36:31] INFO     | FlashAssistant.SWFAnalyzer | Parsed 31 tags from SWF.
+[2026-04-08 21:36:31] INFO     | FlashAssistant.SWFAnalyzer | Analysis complete: AS3 [2 classes, 46 methods, 70 variables, 99 constants]
+[2026-04-08 21:39:30] INFO     | FlashAssistant.SWFAnalyzer | Found 0 cached SWF files.
+[2026-04-08 21:39:31] INFO     | FlashAssistant.SWFAnalyzer | Found 0 cached SWF files.
+[2026-04-08 21:43:26] WARNING  | FlashAssistant.GUI | ⛔ EMERGENCY STOP ACTIVATED
+[2026-04-08 21:43:26] INFO     | FlashAssistant.AutoActions | Macro playback stopped.
+[2026-04-08 21:43:26] INFO     | FlashAssistant.TraceLog | Trace log monitoring stopped.
+[2026-04-08 21:43:26] INFO     | FlashAssistant | Application exited.
+[2026-04-08 21:43:34] INFO     | FlashAssistant | Logger initialized [level=INFO, file=C:\Users\lllll\OneDrive\Máy tính\vpt\logs\flashassistant.log]
+[2026-04-08 21:43:34] INFO     | FlashAssistant | ==================================================
+[2026-04-08 21:43:34] INFO     | FlashAssistant | Flash Player Game Assistant v1.0
+[2026-04-08 21:43:34] INFO     | FlashAssistant | ==================================================
+[2026-04-08 21:43:34] INFO     | FlashAssistant | Mode: LIVE
+[2026-04-08 21:43:34] INFO     | FlashAssistant | Process: flash.exe
+[2026-04-08 21:43:34] INFO     | FlashAssistant | Emergency stop: F12
+[2026-04-08 21:43:34] INFO     | FlashAssistant.WindowManager | WindowManager init [process=flash.exe, keyword=Adobe Flash Player]
+[2026-04-08 21:43:34] INFO     | FlashAssistant.InputSimulator | InputSimulator init [dry_run=False, offset=3px]
+[2026-04-08 21:43:34] INFO     | FlashAssistant.ScreenCapture | ScreenCapture init [dir=screenshots]
+[2026-04-08 21:43:34] INFO     | FlashAssistant.SOLReader | SOLReader initialized.
+[2026-04-08 21:43:34] INFO     | FlashAssistant.ScreenOCR | ScreenOCR initialized [tesseract=available, lang=eng]
+[2026-04-08 21:43:34] INFO     | FlashAssistant.TraceLog | TraceLogMonitor initialized [log=C:\Users\lllll\AppData\Roaming\Macromedia\Flash Player\Logs\flashlog.txt]
+[2026-04-08 21:43:34] INFO     | FlashAssistant.GUI | Emergency stop hotkey registered: F12
+[2026-04-08 21:43:34] INFO     | FlashAssistant.GUI | Starting Flash Game Assistant GUI...
+[2026-04-08 21:43:35] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=23296, 1066x724]
+[2026-04-08 21:43:48] INFO     | FlashAssistant.SWFAnalyzer | Downloading SWF from: https://s3-vuaphapthuat.goplay.vn/s/s48/GameLoader.swf?user=dsa_zxc16@goid&pass=186b97f61dd4bdb1a272580dcbc152b7&version=0.9.9a33.490
+[2026-04-08 21:43:48] INFO     | FlashAssistant.SWFAnalyzer | SWF downloaded: C:\Users\lllll\OneDrive\Máy tính\vpt\downloads\GameLoader.swf (109.4 KB)
+[2026-04-08 21:43:48] INFO     | FlashAssistant.SWFAnalyzer | SWF: v9, zlib, 1050x665, 30.0 fps, 1 frames
+[2026-04-08 21:43:48] INFO     | FlashAssistant.SWFAnalyzer | Parsed 31 tags from SWF.
+[2026-04-08 21:43:48] INFO     | FlashAssistant.SWFAnalyzer | Analysis complete: AS3 [2 classes, 46 methods, 70 variables, 99 constants]
+[2026-04-08 21:43:56] INFO     | FlashAssistant.GUI | SWF results saved to C:/Users/lllll/OneDrive/Máy tính/swf_analysis.txt
+[2026-04-08 21:47:20] INFO     | FlashAssistant | Interrupted by user.
+[2026-04-08 21:47:20] INFO     | FlashAssistant | Application exited.
+[2026-04-08 21:47:22] INFO     | FlashAssistant | Logger initialized [level=INFO, file=C:\Users\lllll\OneDrive\Máy tính\vpt\logs\flashassistant.log]
+[2026-04-08 21:47:22] INFO     | FlashAssistant | ==================================================
+[2026-04-08 21:47:22] INFO     | FlashAssistant | Flash Player Game Assistant v1.0
+[2026-04-08 21:47:22] INFO     | FlashAssistant | ==================================================
+[2026-04-08 21:47:22] INFO     | FlashAssistant | Mode: LIVE
+[2026-04-08 21:47:22] INFO     | FlashAssistant | Process: flash.exe
+[2026-04-08 21:47:22] INFO     | FlashAssistant | Emergency stop: F12
+[2026-04-08 21:47:22] INFO     | FlashAssistant.WindowManager | WindowManager init [process=flash.exe, keyword=Adobe Flash Player]
+[2026-04-08 21:47:22] INFO     | FlashAssistant.InputSimulator | InputSimulator init [dry_run=False, offset=3px]
+[2026-04-08 21:47:22] INFO     | FlashAssistant.ScreenCapture | ScreenCapture init [dir=screenshots]
+[2026-04-08 21:47:22] INFO     | FlashAssistant.SOLReader | SOLReader initialized.
+[2026-04-08 21:47:22] INFO     | FlashAssistant.ScreenOCR | ScreenOCR initialized [tesseract=available, lang=eng]
+[2026-04-08 21:47:22] INFO     | FlashAssistant.TraceLog | TraceLogMonitor initialized [log=C:\Users\lllll\AppData\Roaming\Macromedia\Flash Player\Logs\flashlog.txt]
+[2026-04-08 21:47:23] INFO     | FlashAssistant.GUI | Emergency stop hotkey registered: F12
+[2026-04-08 21:47:23] INFO     | FlashAssistant.GUI | Starting Flash Game Assistant GUI...
+[2026-04-08 21:47:23] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=23296, 1066x724]
+[2026-04-08 21:47:37] INFO     | FlashAssistant.MemoryReader | Process opened [PID=23296]
+[2026-04-08 21:47:37] INFO     | FlashAssistant.MemoryReader | Base address: 0x00DC0000 (PID=23296)
+[2026-04-08 21:47:39] INFO     | FlashAssistant.MemoryReader | First scan: searching for int32 = 100 in 1203 regions...
+[2026-04-08 21:47:42] INFO     | FlashAssistant.MemoryReader | Found 93 modules.
+[2026-04-08 21:48:39] INFO     | FlashAssistant.MemoryReader | First scan complete: 21485 addresses found.
+[2026-04-08 21:48:51] INFO     | FlashAssistant | Interrupted by user.
+[2026-04-08 21:48:51] INFO     | FlashAssistant | Application exited.
+[2026-04-08 21:51:25] INFO     | FlashAssistant | Logger initialized [level=INFO, file=C:\Users\lllll\OneDrive\Máy tính\vpt\logs\flashassistant.log]
+[2026-04-08 21:51:25] INFO     | FlashAssistant | ==================================================
+[2026-04-08 21:51:25] INFO     | FlashAssistant | Flash Player Game Assistant v1.0
+[2026-04-08 21:51:25] INFO     | FlashAssistant | ==================================================
+[2026-04-08 21:51:25] INFO     | FlashAssistant | Mode: LIVE
+[2026-04-08 21:51:25] INFO     | FlashAssistant | Process: flash.exe
+[2026-04-08 21:51:25] INFO     | FlashAssistant | Emergency stop: F12
+[2026-04-08 21:51:25] INFO     | FlashAssistant.WindowManager | WindowManager init [process=flash.exe, keyword=Adobe Flash Player]
+[2026-04-08 21:51:25] INFO     | FlashAssistant.InputSimulator | InputSimulator init [dry_run=False, offset=3px]
+[2026-04-08 21:51:25] INFO     | FlashAssistant.ScreenCapture | ScreenCapture init [dir=screenshots]
+[2026-04-08 21:51:25] INFO     | FlashAssistant.SOLReader | SOLReader initialized.
+[2026-04-08 21:51:25] INFO     | FlashAssistant.ScreenOCR | ScreenOCR initialized [tesseract=available, lang=eng]
+[2026-04-08 21:51:25] INFO     | FlashAssistant.TraceLog | TraceLogMonitor initialized [log=C:\Users\lllll\AppData\Roaming\Macromedia\Flash Player\Logs\flashlog.txt]
+[2026-04-08 21:51:25] INFO     | FlashAssistant.GUI | Emergency stop hotkey registered: F12
+[2026-04-08 21:51:25] INFO     | FlashAssistant.GUI | Starting Flash Game Assistant GUI...
+[2026-04-08 21:51:26] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=23296, 1066x724]
+[2026-04-08 21:51:31] INFO     | FlashAssistant.MemoryReader | Process opened [PID=23296]
+[2026-04-08 21:51:31] INFO     | FlashAssistant.MemoryReader | Base address of flash.exe: 0x00DC0000 (PID=23296)
+[2026-04-08 21:51:35] ERROR    | FlashAssistant.MemoryReader | get_modules failed: name 'os' is not defined
+[2026-04-08 21:51:38] ERROR    | FlashAssistant.MemoryReader | get_modules failed: name 'os' is not defined
+[2026-04-08 21:51:46] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=21280, 1066x724]
+[2026-04-08 21:51:47] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=21280, 1066x724]
+[2026-04-08 21:51:48] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=21280, 1066x724]
+[2026-04-08 21:51:51] INFO     | FlashAssistant.MemoryReader | Process handle closed.
+[2026-04-08 21:51:51] INFO     | FlashAssistant.MemoryReader | Process opened [PID=21280]
+[2026-04-08 21:51:51] INFO     | FlashAssistant.MemoryReader | Base address of flash.exe: 0x00DC0000 (PID=21280)
+[2026-04-08 21:51:52] ERROR    | FlashAssistant.MemoryReader | get_modules failed: name 'os' is not defined
+[2026-04-08 21:51:55] INFO     | FlashAssistant.MemoryReader | First scan: searching for int32 = 100 in 791 regions...
+[2026-04-08 21:52:16] INFO     | FlashAssistant.MemoryReader | First scan: searching for int32 = 100 in 1115 regions...
+[2026-04-08 21:52:16] ERROR    | FlashAssistant.MemoryReader | get_modules failed: name 'os' is not defined
+[2026-04-08 21:52:21] ERROR    | FlashAssistant.MemoryReader | get_modules failed: name 'os' is not defined
+[2026-04-08 21:53:02] INFO     | FlashAssistant.MemoryReader | First scan complete: 17783 addresses found.
+[2026-04-08 21:53:20] ERROR    | FlashAssistant.MemoryReader | get_modules failed: name 'os' is not defined
+[2026-04-08 21:53:27] INFO     | FlashAssistant.MemoryReader | First scan complete: 21167 addresses found.
+[2026-04-08 21:54:39] ERROR    | FlashAssistant.MemoryReader | get_modules failed: name 'os' is not defined
+[2026-04-08 22:05:08] INFO     | FlashAssistant | Interrupted by user.
+[2026-04-08 22:05:08] INFO     | FlashAssistant | Application exited.
+[2026-04-08 22:05:09] INFO     | FlashAssistant | Logger initialized [level=INFO, file=C:\Users\lllll\OneDrive\Máy tính\vpt\logs\flashassistant.log]
+[2026-04-08 22:05:09] INFO     | FlashAssistant | ==================================================
+[2026-04-08 22:05:09] INFO     | FlashAssistant | Flash Player Game Assistant v1.0
+[2026-04-08 22:05:09] INFO     | FlashAssistant | ==================================================
+[2026-04-08 22:05:09] INFO     | FlashAssistant | Mode: LIVE
+[2026-04-08 22:05:09] INFO     | FlashAssistant | Process: flash.exe
+[2026-04-08 22:05:09] INFO     | FlashAssistant | Emergency stop: F12
+[2026-04-08 22:05:09] INFO     | FlashAssistant.WindowManager | WindowManager init [process=flash.exe, keyword=Adobe Flash Player]
+[2026-04-08 22:05:09] INFO     | FlashAssistant.InputSimulator | InputSimulator init [dry_run=False, offset=3px]
+[2026-04-08 22:05:09] INFO     | FlashAssistant.ScreenCapture | ScreenCapture init [dir=screenshots]
+[2026-04-08 22:05:09] INFO     | FlashAssistant.SOLReader | SOLReader initialized.
+[2026-04-08 22:05:09] INFO     | FlashAssistant.ScreenOCR | ScreenOCR initialized [tesseract=available, lang=eng]
+[2026-04-08 22:05:09] INFO     | FlashAssistant.TraceLog | TraceLogMonitor initialized [log=C:\Users\lllll\AppData\Roaming\Macromedia\Flash Player\Logs\flashlog.txt]
+[2026-04-08 22:05:09] INFO     | FlashAssistant.GUI | Emergency stop hotkey registered: F12
+[2026-04-08 22:05:09] INFO     | FlashAssistant.GUI | Starting Flash Game Assistant GUI...
+[2026-04-08 22:05:10] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=21280, 1066x724]
+[2026-04-08 22:05:13] INFO     | FlashAssistant.MemoryReader | Process opened [PID=21280]
+[2026-04-08 22:05:13] INFO     | FlashAssistant.MemoryReader | Base address of flash.exe: 0x00DC0000 (PID=21280)
+[2026-04-08 22:05:20] INFO     | FlashAssistant.MemoryReader | Taking memory snapshot (int32) across 1178 regions...
+[2026-04-08 22:05:40] INFO     | FlashAssistant.MemoryReader | Comparing 44734464 addresses against snapshot...
+[2026-04-08 22:06:34] INFO     | FlashAssistant.MemoryReader | Snapshot taken: 136237056 addresses captured (519.7 MB of data).
+[2026-04-08 22:08:55] INFO     | FlashAssistant | Logger initialized [level=INFO, file=C:\Users\lllll\OneDrive\Máy tính\vpt\logs\flashassistant.log]
+[2026-04-08 22:08:55] INFO     | FlashAssistant | ==================================================
+[2026-04-08 22:08:55] INFO     | FlashAssistant | Flash Player Game Assistant v1.0
+[2026-04-08 22:08:55] INFO     | FlashAssistant | ==================================================
+[2026-04-08 22:08:55] INFO     | FlashAssistant | Mode: LIVE
+[2026-04-08 22:08:55] INFO     | FlashAssistant | Process: flash.exe
+[2026-04-08 22:08:55] INFO     | FlashAssistant | Emergency stop: F12
+[2026-04-08 22:08:55] INFO     | FlashAssistant.WindowManager | WindowManager init [process=flash.exe, keyword=Adobe Flash Player]
+[2026-04-08 22:08:55] INFO     | FlashAssistant.InputSimulator | InputSimulator init [dry_run=False, offset=3px]
+[2026-04-08 22:08:55] INFO     | FlashAssistant.ScreenCapture | ScreenCapture init [dir=screenshots]
+[2026-04-08 22:08:55] INFO     | FlashAssistant.SOLReader | SOLReader initialized.
+[2026-04-08 22:08:55] INFO     | FlashAssistant.ScreenOCR | ScreenOCR initialized [tesseract=available, lang=eng]
+[2026-04-08 22:08:55] INFO     | FlashAssistant.TraceLog | TraceLogMonitor initialized [log=C:\Users\lllll\AppData\Roaming\Macromedia\Flash Player\Logs\flashlog.txt]
+[2026-04-08 22:08:56] INFO     | FlashAssistant.GUI | Emergency stop hotkey registered: F12
+[2026-04-08 22:08:56] INFO     | FlashAssistant.GUI | Starting Flash Game Assistant GUI...
+[2026-04-08 22:08:56] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=21280, 1066x724]
+[2026-04-08 22:09:01] INFO     | FlashAssistant.MemoryReader | Process opened [PID=21280]
+[2026-04-08 22:09:01] INFO     | FlashAssistant.MemoryReader | Base address of flash.exe: 0x00DC0000 (PID=21280)
+[2026-04-08 22:09:03] INFO     | FlashAssistant.MemoryReader | Taking memory snapshot (int32) across 1183 regions...
+[2026-04-08 22:09:13] INFO     | FlashAssistant.MemoryReader | Comparing 22597632 addresses against snapshot...
+[2026-04-08 22:10:14] INFO     | FlashAssistant.MemoryReader | Snapshot taken: 137809920 addresses captured (525.7 MB of data).
+[2026-04-08 22:15:20] INFO     | FlashAssistant | Logger initialized [level=INFO, file=C:\Users\lllll\OneDrive\Máy tính\vpt\logs\flashassistant.log]
+[2026-04-08 22:15:20] INFO     | FlashAssistant | ==================================================
+[2026-04-08 22:15:20] INFO     | FlashAssistant | Flash Player Game Assistant v1.0
+[2026-04-08 22:15:20] INFO     | FlashAssistant | ==================================================
+[2026-04-08 22:15:20] INFO     | FlashAssistant | Mode: LIVE
+[2026-04-08 22:15:20] INFO     | FlashAssistant | Process: flash.exe
+[2026-04-08 22:15:20] INFO     | FlashAssistant | Emergency stop: F12
+[2026-04-08 22:15:20] INFO     | FlashAssistant.WindowManager | WindowManager init [process=flash.exe, keyword=Adobe Flash Player]
+[2026-04-08 22:15:20] INFO     | FlashAssistant.InputSimulator | InputSimulator init [dry_run=False, offset=3px]
+[2026-04-08 22:15:20] INFO     | FlashAssistant.ScreenCapture | ScreenCapture init [dir=screenshots]
+[2026-04-08 22:15:20] INFO     | FlashAssistant.SOLReader | SOLReader initialized.
+[2026-04-08 22:15:20] INFO     | FlashAssistant.ScreenOCR | ScreenOCR initialized [tesseract=available, lang=eng]
+[2026-04-08 22:15:20] INFO     | FlashAssistant.TraceLog | TraceLogMonitor initialized [log=C:\Users\lllll\AppData\Roaming\Macromedia\Flash Player\Logs\flashlog.txt]
+[2026-04-08 22:15:21] INFO     | FlashAssistant.GUI | Emergency stop hotkey registered: F12
+[2026-04-08 22:15:21] INFO     | FlashAssistant.GUI | Starting Flash Game Assistant GUI...
+[2026-04-08 22:15:21] INFO     | FlashAssistant.WindowManager | Found Flash Player window: 'clone-1' [PID=21280, 1066x724]
+[2026-04-08 22:15:26] INFO     | FlashAssistant.MemoryReader | Process opened [PID=21280]
+[2026-04-08 22:15:26] INFO     | FlashAssistant.MemoryReader | Base address of flash.exe: 0x00DC0000 (PID=21280)
+[2026-04-08 22:15:29] INFO     | FlashAssistant.MemoryReader | Taking memory snapshot (int32) across 1185 regions...
+[2026-04-08 22:15:40] INFO     | FlashAssistant.MemoryReader | Comparing 24176640 addresses against snapshot...
